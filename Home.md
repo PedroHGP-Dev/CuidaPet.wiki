@@ -16,13 +16,13 @@ Links de Navegação da Wiki
 
 Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
 
-* **[Fase 1 – Concepção do Projeto e Justificativa](Fase-1-Concepcao-do-Projeto-e-Justificativa)**
+* **[Fase 1 – Concepção do Projeto e Justificativa](Fase-1-–-Concepção-do-Projeto-e-Justificativa)**
   *Definição do tema, relevância pedagógica e objetivos de aprendizagem.*
 
-* **[Fase 2: Análise de Mercado e Matriz de Conteúdo](Fase-2-Analise-de-Mercado-e-Matriz-de-Conteudo)**
+* **[Fase 2 – Análise de Mercado e Definição de Conteúdo](Fase-2-–-Análise-de-Mercado-e-Definição-de-Conteúdo)**
   *Estudo comparativo de concorrentes (Skeelo, MasterNow, etc.) e mapeamento do acervo do app.*
 
-* **[Fase 3: Protótipo de Interface](Fase-3-Prototipacao-de-Interface)**
+* **[Fase 3 – Prototipação de Interface](Fase-3-–-Prototipação-de-Interface)**
   *Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente) e organização do código-fonte em Flutter.*
 
 Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente) e organização do código-fonte em Flutter.
