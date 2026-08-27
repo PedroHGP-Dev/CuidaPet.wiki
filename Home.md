@@ -1,18 +1,27 @@
-Literatura+: Documentação Oficial do Projeto
-Alunos: Pedro Henrique Gonçalves Paiva e Joaquim Eugênio Fernandes
+### Literatura+: Documentação Oficial do Projeto
 
-Turma: 3° INFO H
+**Alunos:** Pedro Henrique Gonçalves Paiva e Joaquim Eugênio Fernandes
 
-Orientador: João Roberto Caixeta | Disciplina: Língua Portuguesa
+**Turma:** 3° INFO H
 
-Tecnologia: Flutter (Dart)
+**Orientador:** João Roberto Caixeta | **Disciplina:** Língua Portuguesa
 
-Visão Geral do Aplicativo
+**Tecnologia:** Flutter (Dart)
+
+
+***
+
+
+**Visão Geral do Aplicativo**
 O Literatura+ é uma solução educacional mobile desenvolvida em Flutter, projetada para servir como uma enciclopédia interativa e linha do tempo guia dos movimentos literários brasileiros (do Quinhentismo ao Modernismo).
 
 O aplicativo combate a aprendizagem passiva ao conectar o contexto histórico das épocas às características das obras e autores de forma visual, estruturada e gamificada, auxiliando estudantes na preparação para o ENEM e vestibulares.
 
-Links de Navegação da Wiki
+
+***
+
+
+## Links de Navegação da Wiki
 
 Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
 
@@ -24,7 +33,3 @@ Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
 
 * **[Fase 3 – Prototipação de Interface](Fase-3-–-Prototipação-de-Interface)**
   *Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente) e organização do código-fonte em Flutter.*
-
-Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente) e organização do código-fonte em Flutter.
-
-Esta é a página principal da Wiki do repositório. Use o menu lateral ou os links acima para navegar por todas as etapas documentadas do trabalho.
