@@ -16,7 +16,7 @@ Links de Navegação da Wiki
 
 Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
 
-* **[Fase 1: Concepção do Projeto e Justificativa](Fase-1-Concepcao-do-Projeto-e-Justificativa)**
+* **[Fase 1 – Concepção do Projeto e Justificativa](Fase-1-Concepcao-do-Projeto-e-Justificativa)**
   *Definição do tema, relevância pedagógica e objetivos de aprendizagem.*
 
 * **[Fase 2: Análise de Mercado e Matriz de Conteúdo](Fase-2-Analise-de-Mercado-e-Matriz-de-Conteudo)**
